@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>🎆 新年快乐 🎆</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: black;
+      overflow: hidden;
+    }
+
+    #start {
+      position: fixed;
+      inset: 0;
+      background: black;
+      color: gold;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 36px;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    #message {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: gold;
+      font-size: 48px;
+      font-family: "Microsoft YaHei";
+      z-index: 5;
+      display: none;   /* 关键：先不显示 */
+      pointer-events: none;
+    }
+
+
+    canvas {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 点击开始页面 -->
+  <div id="start">
+    🎆 点击开始 🎶
+  </div>
+
+  <!-- 烟花 -->
+  <canvas id="canvas"></canvas>
+
+  <!-- 新年祝福文字 -->
+  <div id="message">🎉 神，人新年快乐 🎉</div>
+
+
+  <!-- 背景音乐 -->
+  <audio id="bgm" loop>
+    <source src="bgm.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="fireworks.js"></script>
+</body>
+</html>
